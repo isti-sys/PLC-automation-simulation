@@ -1,6 +1,6 @@
 # PLC Automation Simulation
 
-Kumpulan project simulasi PLC & Automation yang saya buat selama belajar dan magang di bidang otomasi industri.
+Kumpulan project simulasi PLC & Automation yang saya buat selama belajar
 
 Fokus utama: **Logika kontrol, Timer, Latching, dan Sequencing** menggunakan Siemens LOGO! Soft Comfort.
 
